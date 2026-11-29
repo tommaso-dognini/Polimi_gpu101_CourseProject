@@ -67,3 +67,7 @@ Below is the BFS animation, illustrating the algorithm's step-by-step traversal:
 
 ![BFS Animation](bfs_animation.gif)
 
+
+## License
+
+[MIT](LICENSE)
